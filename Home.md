@@ -12,7 +12,7 @@ Instalation de jena pour la web sémantique :
 
 Mise en place de TomcatEE  
 Suivre le topo du prof ou si vous voulez faire compliqué, sionon :   
-1) télécharger ma version de tomcatEE  [https://drive.google.com/open?id=0B_-tKMPzBqVWMFNLWGloT1E1bFE](https://drive.google.com/open?id=0B_-tKMPzBqVWMFNLWGloT1E1bFE)
+1) télécharger ma version de tomcatEE  [https://drive.google.com/open?id=0B_-tKMPzBqVWMFNLWGloT1E1bFE](https://drive.google.com/open?id=0B_-tKMPzBqVWMFNLWGloT1E1bFE)  
 2) décompresser sur le disque à un chemin sans espace  
 3) modifier le fichier conf/tomee.xml et modifier la ligne JdbcUrl jdbc:derby:C:/bdd/AlbumDB;create=true par JdbcUrl jdbc:derby:VOTRECHEMINPOURLABDD;create=true  
 4) ouvrir eclipse aller sur New -> Dynamic web project  
