@@ -19,5 +19,5 @@ Suivre le topo du prof ou si vous voulez faire compliqué, sionon :
 5) cliquer sur "New Runtime", sélectionner "appacheTomcat 7",  "next" , donner un nom à votre runtime et sélectionner le dossier ou vous avez décompressé tomcatEE, puis cliquer sur terminer     
 6) Vous avez un onglet serveur dans l'explorateur des projets, bien vérifier que le fichier tomee.xml est présent sinon le copier depuis le dossier config du serveur   
 7) faire le git clone du projet  
-8) en sélectionnant le fichier acceuil.xhtml et en faisant run on serveur ca devrait marcher... enfin bon un théorie...
+8) en sélectionnant le fichier acceuil.xhtml et en faisant run on server ca devrait marcher... enfin bon un théorie...
 
