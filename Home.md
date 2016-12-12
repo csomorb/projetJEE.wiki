@@ -17,7 +17,13 @@ Suivre le topo du prof ou si vous voulez faire compliqué, sionon :
 3) modifier le fichier conf/tomee.xml et modifier la ligne JdbcUrl jdbc:derby:C:/bdd/AlbumDB;create=true par JdbcUrl jdbc:derby:VOTRECHEMINPOURLABDD;create=true  
 4) ouvrir eclipse aller sur New -> Dynamic web project  
 5) cliquer sur "New Runtime", sélectionner "appacheTomcat 7",  "next" , donner un nom à votre runtime et sélectionner le dossier ou vous avez décompressé tomcatEE, puis cliquer sur terminer     
-6) Vous avez un onglet serveur dans l'explorateur des projets, bien vérifier que le fichier tomee.xml est présent sinon le copier depuis le dossier config du serveur   
+6) vous avez un onglet serveur dans l'explorateur des projets, bien vérifier que le fichier tomee.xml est présent sinon le copier depuis le dossier config du serveur   
 7) faire le git clone du projet  
-8) en sélectionnant le fichier acceuil.xhtml et en faisant run on server ca devrait marcher... enfin bon un théorie...
+8) dans le web.xml modifier la partie en gras par le doissier de votre projet sur le disque, c'est pour l'enregistrement des photos, si vous ne mattez pas le dossier du projet ca ne marche pas..   
+\<!-- Directoire ou sauvegarder les photos --\>  
+  \<context-param\>  
+    \<param-name\>directory\</param-name\>  
+    \<param-value\>**C:\Users\Barna\workspace\rera\**WebContent\resources\img\</param-value\>  
+  \</context-param\>  
+8) en sélectionnant le fichier acceuil.xhtml et en faisant run on server ca devrait marcher... si tout se passe bien...
 
