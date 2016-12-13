@@ -27,3 +27,6 @@ Suivre le topo du prof ou si vous voulez faire compliqué, sionon :
   \</context-param\>  
 8) en sélectionnant le fichier acceuil.xhtml et en faisant run on server ca devrait marcher... si tout se passe bien...
 
+
+Pour Jena ce serait cool d'utiliser cette vocab : 
+[https://jena.apache.org/documentation/javadoc/jena/org/apache/jena/vocabulary/VCARD.html](https://jena.apache.org/documentation/javadoc/jena/org/apache/jena/vocabulary/VCARD.html)
